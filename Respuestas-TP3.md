@@ -26,4 +26,4 @@ _La asignación de memoria estática se hace cuando se compila el programa, es d
 
 # Cuando usar Memoria Estática o Dinámica
 
-_Es conveniente usar memoria estática cuando y la memoria dinámica es conveniente usar cuando no se conoce la cantidad de datos o elementos que se van a usar_
+_Es conveniente usar memoria estática cuando se requiera hacer operaciones o programas los cuales no necesiten modificar el tamaño de asignación de la memoria y la memoria dinámica es conveniente usar cuando no se conoce la cantidad de datos o elementos que se van a usar_
